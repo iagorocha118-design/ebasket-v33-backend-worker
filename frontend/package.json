@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-v33-frontend",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
